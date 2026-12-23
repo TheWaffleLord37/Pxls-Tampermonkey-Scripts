@@ -106,18 +106,20 @@ https://github.com/TheWaffleLord37/Pxls-Tampermonkey-Scripts/raw/main/Pxls%20Coo
 ----------------------------------------------------------------------------------------------------<br><br>
 
 ### Scripts made by daavko[]()
-(Auto template color, milestone alerts, grief detector, template stats)
-
-https://pxls.daavko.moe/<br><br><br>
+(Auto template color, milestone alerts, grief detector, template stats)<br>
+https://pxls.daavko.moe/<br><br>
 
 ----------------------------------------------------------------------------------------------------<br><br>
 
 ### Script made by MotH[]()
-(Pixel Activity)
+(Pixel Activity)<br>
+<s>https://github.com/zf-moth/pxls.space-userscripts#readme</s>
 
-https://github.com/zf-moth/pxls.space-userscripts#readme<br><br><br>
 
-----------------------------------------------------------------------------------------------------<br><br><br>
+Fixed version by 11pixels<br>
+https://gist.github.com/XYZenix/df0d285fa863faea0b84a4c63cf168c5/raw/4a83a2cd33fd6d4a990cf66c5694a009b0859eb4/pixel-activity.user.js<br><br>
+
+----------------------------------------------------------------------------------------------------<br><br>
 
 ## Below this is a style as opposed to a script, and it uses a different extension called Stylus:<br>https://github.com/openstyles/stylus?tab=readme-ov-file#releases
 
